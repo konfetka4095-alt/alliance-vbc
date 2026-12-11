@@ -10,7 +10,7 @@ const RegistrationModule = {
   initialized: false,
   currentStep: 1,
   skipProgramStep: false,
-  selectedCategory: 'house-league-grade-6-9',
+  selectedCategory: 'winter-house-st-gabriel-5-8',
   selectedSessionId: '',
   formData: {
     category: 'House League',
@@ -144,7 +144,7 @@ const RegistrationModule = {
     this.currentStep = this.skipProgramStep ? 2 : 1;
 
     // The general Register buttons open the current Rep Tryout program chooser.
-    if (categoryKey === 'programs') categoryKey = 'house-league-grade-6-9';
+    if (categoryKey === 'programs') categoryKey = 'winter-house-st-gabriel-5-8';
 
     // Never silently fall back to 15U for an unknown clinic key.
     // A stale cached programs.js used to make newly added clinics open 15U.
@@ -154,6 +154,10 @@ const RegistrationModule = {
       return;
     }
 
+    if ((window.ALLIANCE_ARCHIVED_PROGRAMS || []).includes(categoryKey) || window.ALLIANCE_PROGRAMS[categoryKey].registrationClosed) {
+      alert('Registration for this past program is closed. Please choose a current winter program.');
+      return;
+    }
     this.selectedCategory = categoryKey;
     const program = window.ALLIANCE_PROGRAMS[categoryKey];
     const sessions = program.sessions || [];

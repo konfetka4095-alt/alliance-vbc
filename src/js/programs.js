@@ -119,7 +119,7 @@ window.ALLIANCE_PROGRAMS = {
       "name": "Youth Volleyball Clinic — Grades 4–6",
       "category": "Youth Volleyball Clinic",
       "date": "January 7–March 25, 2027 · 11 weeks · No class March 18",
-      "time": "Thursdays, 4:00–6:00 PM",
+      "time": "Thursdays, 3:00–5:00 PM",
       "venue": "Hollywood Public School",
       "address": "360 Hollywood Ave, North York, ON",
       "grades": "4–6",
@@ -298,3 +298,6 @@ window.ALLIANCE_PROGRAMS = {
     "born": 2013
   }
 };
+
+// Public registration availability; historical program definitions retained.
+window.ALLIANCE_ARCHIVED_PROGRAMS = ["skill-sessions", "house-league-grade-6-9", "clinic-grade-5-8-moraine", "clinic-grade-4-5-fall", "clinic-pleasantville-6-8", "clinic-8-11", "bayview-free-trial", "house-league-bayview-fridays", "12u", "13u", "14u", "15u"];
