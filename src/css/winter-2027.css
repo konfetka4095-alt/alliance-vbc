@@ -55,19 +55,25 @@
 
 .winter-hero-guide{color:#fff;text-decoration:underline;text-underline-offset:3px}.winter-hero-guide:hover{color:#ffd1e1}
 
-/* Winter camp homepage feature — typographic, no external or stock imagery. */
-.winter-camp-feature{background:#fff;padding:1.75rem 0;border-bottom:1px solid #e2e8f0}
-.winter-camp-feature-inner{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);align-items:center;background:radial-gradient(ellipse at 100% 0%,#1d3854 0%,transparent 65%),#0a1426;border-radius:12px;border-left:4px solid #ff0055;padding:clamp(1.35rem,3vw,2.7rem);color:#fff}
-.winter-camp-feature .winter-label{color:#c3d5e6;font-size:.72rem;letter-spacing:.14em}
-.winter-camp-copy h2{font-family:var(--font-display);font-size:clamp(2rem,3.3vw,3rem);line-height:1.12;color:#fff;margin:.45rem 0 .7rem;letter-spacing:.01em}
-.winter-camp-copy h2 em{font-style:normal;color:#ff0055}
-.winter-camp-copy p{color:#e2ebf5;max-width:520px;font-size:.95rem;line-height:1.6;margin:0 0 .85rem}
-.winter-camp-audience{display:block;color:#c3d5e6;font-size:.78rem;font-weight:600;line-height:1.5}
-.winter-camp-details{min-width:0;border-left:1px solid #ffffff32;padding-left:clamp(1.25rem,3vw,2.5rem)}
-.winter-camp-date-label{color:#c3d5e6;font-size:.68rem;font-weight:700;letter-spacing:.13em;margin-bottom:.25rem}
-.winter-camp-dates{font-family:var(--font-display);font-size:clamp(1.3rem,2.5vw,1.9rem);font-weight:600;line-height:1.25;color:#fff;margin-bottom:.45rem}
-.winter-camp-detail-line,.winter-camp-price{font-size:.85rem;line-height:1.6;color:#e2ebf5}
-.winter-camp-price{font-weight:700;margin-top:.25rem;color:#fff}
-.winter-camp-detail-line span,.winter-camp-price span{color:#ff0055;margin:0 .2rem}
-.winter-camp-action{margin-top:1.15rem;display:inline-flex;align-items:center;justify-content:center;gap:.55rem;text-align:center;white-space:normal}
-@media(max-width:700px){.winter-camp-feature{padding:1rem 0}.winter-camp-feature-inner{grid-template-columns:minmax(0,1fr);gap:1.15rem;margin-inline:auto;width:calc(100% - 32px)}.winter-camp-details{border-left:0;border-top:1px solid #ffffff32;padding:1rem 0 0}.winter-camp-action{width:100%}}
+/* Homepage: one continuous dark opening, with promotions aligned to the hero.
+   The athlete photograph remains in the original hero; no additional imagery. */
+.winter-home-opening{background:#081426;color:#fff}
+.winter-home-opening .winter-home-hero{background:#081426;min-height:min(735px,86svh);padding-bottom:4.5rem}
+.winter-home-opening .winter-home-hero .hero-overlay{background:linear-gradient(0deg,#081426 0%,#081426e8 9%,#08142600 37%),linear-gradient(90deg,#060b18f5 0%,#0b1b32ed 29%,#122b4682 57%,#10263c13 100%)!important}
+.winter-home-promotions{position:relative;z-index:4;margin-top:-1.25rem;padding-bottom:2.8rem}
+.winter-promo-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid #bdd2e54a;align-items:stretch}
+.winter-promo{min-width:0;display:flex;flex-direction:column;align-items:flex-start;padding:1.7rem 0 0;gap:1.35rem}
+.winter-promo-camp{padding-right:clamp(1.5rem,4vw,3.5rem)}
+.winter-promo-tournament{border-left:1px solid #bdd2e52c;padding-left:clamp(1.5rem,4vw,3.5rem)}
+.winter-promo-copy{flex:1;min-width:0}
+.winter-promo-label{display:block;color:#bacde0;font-size:.7rem;line-height:1.5;letter-spacing:.105em;font-weight:800;margin-bottom:.55rem}
+.winter-promo h2{font-family:var(--font-display);font-size:clamp(1.65rem,2.7vw,2.35rem);line-height:1.15;letter-spacing:.015em;color:#fff;margin:0 0 .65rem}
+.winter-promo h2 em{font-style:normal;color:#ff0055}
+.winter-promo p{color:#d8e4f1;font-size:.88rem;line-height:1.65;margin:0 0 .45rem;max-width:530px}
+.winter-promo .winter-promo-audience{font-size:.78rem;color:#b9cce0;font-weight:600}
+.winter-promo .winter-promo-date{font-family:var(--font-display);font-size:1.15rem;font-weight:600;letter-spacing:.025em;color:#fff;margin:.85rem 0 .15rem}
+.winter-promo .winter-promo-meta{font-size:.82rem;color:#d8e4f1;margin-bottom:.25rem}
+.winter-promo .winter-promo-price{font-size:.85rem;font-weight:700;color:#fff;margin:0}
+.winter-promo .winter-promo-action{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-family:var(--font-sans);font-size:.76rem;font-weight:800;letter-spacing:.045em;line-height:1.45;min-height:48px;padding:.8rem 1.15rem;white-space:normal;border-radius:6px;text-align:center;width:auto;max-width:100%;box-shadow:none;margin:0}
+.winter-promo .winter-promo-action:focus-visible{outline:2px solid #fff;outline-offset:4px}
+@media(max-width:768px){.winter-home-opening .winter-home-hero{min-height:auto;padding-top:calc(var(--header-height) + 3rem);padding-bottom:3rem}.winter-home-opening .winter-home-hero .hero-overlay{background:linear-gradient(180deg,#09192d80 0%,#09192de0 60%,#081426 100%)!important}.winter-home-promotions{margin-top:0;padding-bottom:2rem}.winter-promo-grid{grid-template-columns:minmax(0,1fr)}.winter-promo-camp,.winter-promo-tournament{padding:1.4rem 0 1.5rem;border-left:0}.winter-promo-tournament{border-top:1px solid #bdd2e54a;padding-bottom:0}.winter-promo .winter-promo-action{width:100%}.winter-promo h2{font-size:1.9rem}.winter-promo{gap:1rem}}
