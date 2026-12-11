@@ -1,0 +1,64 @@
+/* Seasonal styling: original imagery, Alliance navy and pink, cool winter accents. */
+.winter-kicker{display:flex;align-items:center;gap:.65rem;font-size:.78rem;letter-spacing:.12em;font-weight:800;color:#d7e6f5;margin-bottom:1.25rem;line-height:1.5}
+.winter-kicker span{width:9px;height:9px;background:#ff0055;border-radius:50%;flex:none;box-shadow:0 0 0 5px #ff005526}
+.winter-home-hero{background:#07172b;min-height: min(850px, 100svh);padding-bottom:4rem}
+.winter-home-hero .hero-overlay{background:linear-gradient(90deg,#060b18f5 0%,#0b1b32ed 29%,#122b4682 57%,#10263c13 100%),linear-gradient(0deg,#09192de6 0%,transparent 36%)!important}
+.winter-home-hero .hero-headline{font-size:clamp(3.1rem,6.9vw,5.7rem);line-height:1.02;margin-bottom:1.3rem}
+.winter-home-hero .hero-subtext{color:#e2ebf5;max-width:550px;margin-bottom:1.7rem}
+.winter-home-hero .hero-cta-group{margin-bottom:1.8rem;gap:1rem}
+.winter-secondary-cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.8rem 1.15rem;border:1px solid #d0dceb;border-radius:6px;color:#fff;font-weight:800;font-size:.88rem;text-decoration:none}
+.winter-secondary-cta:hover{background:#ffffff1c;color:#fff}
+.winter-hero-note{border-top:1px solid #b8d2e64a;padding-top:1rem;max-width:580px;color:#d5e3f1;font-weight:700;letter-spacing:.045em;font-size:.76rem;line-height:1.8}
+.winter-hero-note span{color:#ff0055;margin:0 .3rem}
+.winter-camp-feature{background:linear-gradient(120deg,#edf5fb,#fff 70%);padding:2.4rem 0;border-bottom:1px solid #dbe6f0}
+.winter-camp-feature-inner{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr);gap:2rem;align-items:center}
+.winter-camp-photo{overflow:hidden;border-radius:12px;min-height:180px;background:#0f1a36}
+.winter-camp-photo img{display:block;width:100%;height:240px;object-fit:cover}
+.winter-label{color:#b90040;font-weight:800;font-size:.75rem;letter-spacing:.11em}
+.winter-camp-copy h2{font-family:var(--font-display);font-size:clamp(2.1rem,4vw,3.1rem);line-height:1.1;color:#0a1128;margin:.45rem 0 .7rem}
+.winter-camp-copy h2 em,.season-landing-hero em{font-style:normal;color:#ff0055}
+.winter-camp-copy p{color:#334155;max-width:620px;line-height:1.55}
+.winter-camp-facts{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.2rem}
+.winter-camp-facts span{padding:.45rem .65rem;border:1px solid #d2e0ec;background:#fff;border-radius:5px;color:#21374e;font-size:.78rem;font-weight:800}
+#view-programs .page-hero,#view-camps .page-hero{background:radial-gradient(ellipse at 88% 5%,#264767 0%,transparent 50%),linear-gradient(115deg,#060b18,#112b46);border-bottom:3px solid #ff0055}
+#view-programs .page-hero-desc,#view-camps .page-hero-desc{color:#d7e6f5}
+#view-programs .page-container{background:linear-gradient(180deg,#eef5fb,#f8fafc 65%);padding-top:2.5rem}
+#view-programs .program-filter-fields{grid-template-columns:1fr 1fr 1.2fr}
+#view-programs .winter-program-card,#view-programs .program-bayview-card{border:1px solid #d8e3ed;border-left:4px solid #ff0055;background:#fff;box-shadow:0 7px 22px #0a112809}
+#view-programs .program-meta-box{background:#f2f6fb}
+.winter-guide-link{font-size:.82rem;font-weight:700;color:#b90040;display:inline-block;margin-top:.3rem}
+.season-landing{background:#f2f6fa;color:#0a1128;min-height:100vh;font-family:var(--font-sans)}
+.season-wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.season-nav,.season-footer{background:#060b18;color:#fff;padding:1.15rem 0}
+.season-nav .season-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.season-nav img{display:block;width:185px;max-width:100%;height:auto}
+.season-nav nav{display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+.season-nav a,.season-footer a{color:#e2ebf5;font-size:.88rem;font-weight:600;text-decoration:none}
+.season-landing-hero{padding:4.5rem 0;background:linear-gradient(90deg,#060b18f7,#102641df 56%,#10264190),url('../assets/images/clinic-training.jpg') center/cover;color:#fff;border-bottom:3px solid #ff0055}
+.season-landing-hero h1{font-family:var(--font-display);font-size:clamp(2.6rem,6vw,5rem);line-height:1.06;margin:.5rem 0 1rem;max-width:780px;color:#fff}
+.season-landing-hero p{max-width:660px;color:#e1eaf4;line-height:1.7;margin:0 0 1.5rem}
+.season-list{padding:2.5rem 0 3.5rem;scroll-margin-top:20px}
+.season-list-heading{font-family:var(--font-display);font-size:2rem;margin-bottom:1.1rem;color:#0a1128}
+.season-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.season-card{background:#fff;border:1px solid #d9e3ed;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 20px #0a11280a}
+.season-card-top{background:linear-gradient(120deg,#0a1128,#203b56);padding:1.3rem;color:#fff;border-top:4px solid #ff0055}
+.season-card-top span{color:#ffd1e1;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.season-card-top h2{font-family:var(--font-display);font-size:1.85rem;color:#fff;line-height:1.2;margin:.4rem 0;text-transform:uppercase}
+.season-card-top p{color:#e3ecf5;margin:0;font-size:.92rem}
+.season-card-body{padding:1.3rem;display:flex;flex-direction:column;gap:.7rem;flex:1;line-height:1.5}
+.season-card-body p{margin:0;color:#334155;font-size:.9rem}
+.season-card-body small,.season-card-body .season-note{color:#52647b;font-size:.8rem}
+.season-card-action{margin-top:auto;padding-top:1rem;border-top:1px solid #e1e8f0;display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.season-card-action strong{font-family:var(--font-display);font-size:1.7rem;color:#b90040}
+.season-payment,.season-more{color:#475569;font-size:.9rem;margin:1.3rem 0 0;line-height:1.8}
+.season-more a{color:#b90040;font-weight:800}
+.season-camp-offer{background:#fff;border-left:4px solid #ff0055;padding:1.35rem 1.5rem;margin-bottom:1.8rem;border-radius:8px}
+.season-camp-offer h2{font-family:var(--font-display);font-size:1.8rem;color:#0a1128;margin-bottom:.5rem}
+.season-camp-offer strong{color:#b90040}
+.season-footer{padding:2rem 0;text-align:center}
+.season-footer p{margin-top:.6rem}
+@media(max-width:900px){.season-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#view-programs .program-filter-fields{grid-template-columns:1fr 1fr}.winter-camp-feature-inner{gap:1.25rem}}
+@media(max-width:640px){.winter-home-hero{min-height:auto;padding-top:calc(var(--header-height) + 3rem);padding-bottom:2.4rem}.winter-home-hero .hero-overlay{background:linear-gradient(180deg,#09192d7d,#09192ddf 50%,#060b18f7)!important}.winter-home-hero .hero-headline{font-size:clamp(2.8rem,11vw,4rem)}.winter-home-hero .hero-cta-group{align-items:stretch;flex-direction:column}.winter-camp-feature-inner{grid-template-columns:1fr}.winter-camp-photo img{height:190px}.winter-camp-feature{padding:1.6rem 0}.winter-hero-note{font-size:.67rem}.season-grid{grid-template-columns:1fr}.season-nav .season-wrap{align-items:flex-start;flex-direction:column;gap:.8rem}.season-nav nav{gap:.9rem}.season-landing-hero{padding:3rem 0}.season-wrap{width:calc(100% - 32px)}}
+@media(max-width:380px){#view-programs .program-filter-fields{grid-template-columns:1fr}}
+
+.winter-hero-guide{color:#fff;text-decoration:underline;text-underline-offset:3px}.winter-hero-guide:hover{color:#ffd1e1}
