@@ -55,25 +55,46 @@
 
 .winter-hero-guide{color:#fff;text-decoration:underline;text-underline-offset:3px}.winter-hero-guide:hover{color:#ffd1e1}
 
-/* Homepage: one continuous dark opening, with promotions aligned to the hero.
-   The athlete photograph remains in the original hero; no additional imagery. */
-.winter-home-opening{background:#081426;color:#fff}
-.winter-home-opening .winter-home-hero{background:#081426;min-height:min(735px,86svh);padding-bottom:4.5rem}
-.winter-home-opening .winter-home-hero .hero-overlay{background:linear-gradient(0deg,#081426 0%,#081426e8 9%,#08142600 37%),linear-gradient(90deg,#060b18f5 0%,#0b1b32ed 29%,#122b4682 57%,#10263c13 100%)!important}
-.winter-home-promotions{position:relative;z-index:4;margin-top:-1.25rem;padding-bottom:2.8rem}
-.winter-promo-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid #bdd2e54a;align-items:stretch}
-.winter-promo{min-width:0;display:flex;flex-direction:column;align-items:flex-start;padding:1.7rem 0 0;gap:1.35rem}
-.winter-promo-camp{padding-right:clamp(1.5rem,4vw,3.5rem)}
-.winter-promo-tournament{border-left:1px solid #bdd2e52c;padding-left:clamp(1.5rem,4vw,3.5rem)}
+/* Homepage promotions: a bright, continuous transition from the original hero.
+   Scoped to the homepage; seasonal landing pages and registration styles stay unchanged. */
+.winter-home-opening{background:linear-gradient(180deg,#f2f6fb 0%,#fff 100%);color:#0a1128}
+.winter-home-opening .winter-home-hero{background:#081426;min-height:min(700px,83svh);padding-bottom:5.2rem}
+.winter-home-opening .winter-home-hero .hero-overlay{background:linear-gradient(90deg,#060b18ed 0%,#0b1b32ce 30%,#122b4640 63%,#10263c08 100%),linear-gradient(0deg,#081426a6 0%,transparent 23%)!important}
+.winter-home-promotions{position:relative;z-index:4;margin-top:-2.1rem;padding-bottom:1.8rem}
+.winter-promo-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;align-items:stretch}
+.winter-promo{min-width:0;display:flex;flex-direction:column;align-items:flex-start;padding:1.55rem 1.8rem;gap:1rem;background:#fff;border:1px solid #e0e7ef;border-radius:12px;box-shadow:0 6px 22px #0a11280c}
+.winter-promo-camp{border-top:3px solid #ff0055}
+.winter-promo-tournament{border-top:3px solid #c7d6e6}
 .winter-promo-copy{flex:1;min-width:0}
-.winter-promo-label{display:block;color:#bacde0;font-size:.7rem;line-height:1.5;letter-spacing:.105em;font-weight:800;margin-bottom:.55rem}
-.winter-promo h2{font-family:var(--font-display);font-size:clamp(1.65rem,2.7vw,2.35rem);line-height:1.15;letter-spacing:.015em;color:#fff;margin:0 0 .65rem}
-.winter-promo h2 em{font-style:normal;color:#ff0055}
-.winter-promo p{color:#d8e4f1;font-size:.88rem;line-height:1.65;margin:0 0 .45rem;max-width:530px}
-.winter-promo .winter-promo-audience{font-size:.78rem;color:#b9cce0;font-weight:600}
-.winter-promo .winter-promo-date{font-family:var(--font-display);font-size:1.15rem;font-weight:600;letter-spacing:.025em;color:#fff;margin:.85rem 0 .15rem}
-.winter-promo .winter-promo-meta{font-size:.82rem;color:#d8e4f1;margin-bottom:.25rem}
-.winter-promo .winter-promo-price{font-size:.85rem;font-weight:700;color:#fff;margin:0}
-.winter-promo .winter-promo-action{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-family:var(--font-sans);font-size:.76rem;font-weight:800;letter-spacing:.045em;line-height:1.45;min-height:48px;padding:.8rem 1.15rem;white-space:normal;border-radius:6px;text-align:center;width:auto;max-width:100%;box-shadow:none;margin:0}
-.winter-promo .winter-promo-action:focus-visible{outline:2px solid #fff;outline-offset:4px}
-@media(max-width:768px){.winter-home-opening .winter-home-hero{min-height:auto;padding-top:calc(var(--header-height) + 3rem);padding-bottom:3rem}.winter-home-opening .winter-home-hero .hero-overlay{background:linear-gradient(180deg,#09192d80 0%,#09192de0 60%,#081426 100%)!important}.winter-home-promotions{margin-top:0;padding-bottom:2rem}.winter-promo-grid{grid-template-columns:minmax(0,1fr)}.winter-promo-camp,.winter-promo-tournament{padding:1.4rem 0 1.5rem;border-left:0}.winter-promo-tournament{border-top:1px solid #bdd2e54a;padding-bottom:0}.winter-promo .winter-promo-action{width:100%}.winter-promo h2{font-size:1.9rem}.winter-promo{gap:1rem}}
+.winter-promo-label{display:block;color:#58677c;font-size:.7rem;line-height:1.5;letter-spacing:.075em;font-weight:800;margin-bottom:.45rem}
+.winter-promo h2{font-family:var(--font-display);font-size:clamp(1.65rem,2.5vw,2.2rem);line-height:1.14;letter-spacing:.015em;color:#0a1128;margin:0 0 .5rem}
+.winter-promo h2 em{font-style:normal;color:#d60048}
+.winter-promo p{color:#475569;font-size:.88rem;line-height:1.55;margin:0 0 .4rem;max-width:530px}
+.winter-promo .winter-promo-audience{font-size:.78rem;color:#475569;font-weight:600}
+.winter-promo .winter-promo-date{font-family:var(--font-display);font-size:1.13rem;font-weight:600;letter-spacing:.025em;color:#0a1128;margin:.65rem 0 .15rem}
+.winter-promo .winter-promo-meta{font-size:.82rem;color:#475569;margin-bottom:.2rem}
+.winter-promo .winter-promo-price{font-size:.85rem;font-weight:700;color:#0a1128;margin:0}
+.winter-promo .winter-promo-action{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-family:var(--font-sans);font-size:.76rem;font-weight:800;letter-spacing:.035em;line-height:1.4;min-height:46px;padding:.7rem 1.1rem;white-space:normal;border-radius:6px;text-align:center;width:auto;max-width:100%;box-shadow:none;margin:0}
+.winter-promo .winter-promo-action:focus-visible{outline:2px solid #0a1128;outline-offset:3px}
+.winter-promo-tournament .winter-promo-action{background:#fff;color:#0a1128!important;border:1px solid #c6d0de}
+.winter-promo-tournament .winter-promo-action:hover{background:#f2f6fb;border-color:#0a1128}
+#view-home .winter-home-opening + .programs-section{padding-top:3rem}
+@media(max-width:768px){
+ .winter-home-opening .winter-home-hero{min-height:auto;padding-top:calc(var(--header-height) + 1.65rem);padding-bottom:3rem}
+ .winter-home-opening .winter-home-hero .hero-overlay{background:linear-gradient(90deg,#060b18df 0%,#0b1b32b5 47%,#122b4648 100%),linear-gradient(0deg,#081426d9 0%,#08142640 52%,#08142615 100%)!important}
+ .winter-home-opening .winter-home-hero .hero-headline{font-size:clamp(2.7rem,11vw,4rem);margin-bottom:.85rem}
+ .winter-home-opening .winter-kicker{margin-bottom:.8rem;font-size:.68rem}
+ .winter-home-opening .hero-subtext{font-size:.94rem;line-height:1.5;margin-bottom:1.05rem}
+ .winter-home-opening .hero-cta-group{gap:.55rem;margin-bottom:1rem}
+ .winter-home-opening .hero-cta-group .btn,.winter-home-opening .winter-secondary-cta{min-height:44px;padding:.65rem .9rem;font-size:.79rem}
+ .winter-home-opening .winter-hero-note{padding-top:.65rem;line-height:1.55}
+ .winter-home-promotions{margin-top:-1.1rem;padding:0 1rem 1.15rem}
+ .winter-promo-grid{grid-template-columns:minmax(0,1fr);gap:.7rem}
+ .winter-promo{padding:1rem 1.05rem;gap:.75rem;border-radius:10px}
+ .winter-promo h2{font-size:1.65rem;margin-bottom:.4rem}
+ .winter-promo-label{font-size:.65rem;margin-bottom:.35rem}
+ .winter-promo p{font-size:.82rem;line-height:1.5;margin-bottom:.32rem}
+ .winter-promo .winter-promo-date{margin-top:.55rem;font-size:1.05rem}
+ .winter-promo .winter-promo-action{width:100%;min-height:44px}
+ #view-home .winter-home-opening + .programs-section{padding-top:2.3rem}
+}
