@@ -472,6 +472,7 @@ const RegistrationModule = {
       return `<strong>${p.name}</strong><p class="session-choice-instruction">${'Choose a session *'}</p><div class="tryout-session-choices">${options}</div>`;
     }
 
+    if (p.freeTrial) return `<strong>${p.name}</strong><p>${p.date}<br>${p.time}</p><p>${p.venue}<br>${p.address}</p><p>${p.payment}</p>`;
     return `<strong>${p.name}</strong><p>${p.date}<br>${p.time}</p><p>${p.address}</p>${p.entrance ? `<div class="entrance-note">${p.entrance}</div>` : ''}<p>${p.payment}</p>`;
   },
 

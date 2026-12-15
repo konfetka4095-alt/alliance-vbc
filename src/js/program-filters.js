@@ -4,6 +4,7 @@
   // Coordinates for known school locations; each place is keyed by its public address.
   // St. Gabriel is approximate until its exact building centroid is confirmed.
   const PLACES = [
+    {match:"St. Timothy Catholic Elementary School",name:"St. Timothy Catholic Elementary School",lat:43.7754,lng:-79.3521},
     {match:'St. Gabriel Catholic School',name:'St. Gabriel Catholic School',lat:43.7695,lng:-79.3897},
     {match:'Hollywood Public School',name:'Hollywood Public School',lat:43.770225,lng:-79.391908},
     {match:'Bayview Middle School',name:'Bayview Middle School',lat:43.775871,lng:-79.385473},

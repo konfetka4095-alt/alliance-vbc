@@ -1,4 +1,18 @@
 window.ALLIANCE_PROGRAMS = {
+  "st-timothy-free-trial": {
+      "name": "St. Timothy House League — Free Trial (Grades 6–8)",
+      "category": "House League",
+      "date": "Friday, January 8, 2027",
+      "time": "3:00–5:00 PM",
+      "venue": "St. Timothy Catholic Elementary School",
+      "address": "25 Rochelle Crescent, North York, ON",
+      "grades": "6–8",
+      "dayName": "Friday",
+      "fee": 0,
+      "autoCreateStorage": true,
+      "freeTrial": true,
+      "payment": "Free trial class — no payment required. This registration is for January 8 only."
+  },
   "camp-rep-13-15u": {
       "name": "13U–15U Rep Team Player Camp",
       "category": "Volleyball Camp",
