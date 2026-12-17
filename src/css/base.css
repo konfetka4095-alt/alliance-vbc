@@ -187,3 +187,9 @@ ul, ol {
     transform: translateY(-6px);
   }
 }
+
+/* Desktop page scrollbar: Alliance pink even when idle; touch devices unchanged. */
+@media (min-width: 769px) and (hover: hover) and (pointer: fine) {
+  html { scrollbar-color: var(--color-brand-pink) var(--color-primary-dark); }
+  html::-webkit-scrollbar-thumb { background: var(--color-brand-pink); }
+}
