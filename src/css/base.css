@@ -188,8 +188,52 @@ ul, ol {
   }
 }
 
-/* Desktop page scrollbar: Alliance pink even when idle; touch devices unchanged. */
+/* Desktop vertical scrollbars: visible at rest, never hover-dependent. */
 @media (min-width: 769px) and (hover: hover) and (pointer: fine) {
-  html { scrollbar-color: var(--color-brand-pink) var(--color-primary-dark); }
-  html::-webkit-scrollbar-thumb { background: var(--color-brand-pink); }
+  html {
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
+  }
+  /* Preserve existing background scroll lock when a dialog/menu is open. */
+  html:has(body[style*="overflow: hidden"]) {
+    overflow-y: hidden;
+  }
+  html .modal-container,
+  html .shop-order-dialog {
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
+  }
+  html, .modal-container, .shop-order-dialog {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+  }
+  /* Explicit dimensions select classic rather than overlay scrollbars in Chromium. */
+  html::-webkit-scrollbar,
+  .modal-container::-webkit-scrollbar,
+  .shop-order-dialog::-webkit-scrollbar {
+    width: 10px;
+  }
+  html::-webkit-scrollbar-track,
+  .modal-container::-webkit-scrollbar-track,
+  .shop-order-dialog::-webkit-scrollbar-track {
+    background: var(--color-primary-dark, #060b18);
+  }
+  html::-webkit-scrollbar-thumb,
+  html::-webkit-scrollbar-thumb:hover,
+  html::-webkit-scrollbar-thumb:active,
+  .modal-container::-webkit-scrollbar-thumb,
+  .modal-container::-webkit-scrollbar-thumb:hover,
+  .modal-container::-webkit-scrollbar-thumb:active,
+  .shop-order-dialog::-webkit-scrollbar-thumb,
+  .shop-order-dialog::-webkit-scrollbar-thumb:hover,
+  .shop-order-dialog::-webkit-scrollbar-thumb:active {
+    background: var(--color-brand-pink, #ff0055);
+    border-radius: 5px;
+  }
+  /* Firefox and other browsers without WebKit scrollbar pseudo-elements. */
+  @supports not selector(::-webkit-scrollbar) {
+    html, .modal-container, .shop-order-dialog {
+      scrollbar-color: var(--color-brand-pink, #ff0055) var(--color-primary-dark, #060b18);
+    }
+  }
 }
