@@ -1,4 +1,17 @@
 window.ALLIANCE_PROGRAMS = {
+  "winter-house-st-timothy-6-8": {
+      "name": "St. Timothy House League — Grades 6–8",
+      "category": "House League",
+      "date": "January 8–March 12, 2027 · 10 weeks",
+      "time": "Fridays, 3:00–5:00 PM",
+      "venue": "St. Timothy Catholic Elementary School",
+      "address": "25 Rochelle Crescent, North York, ON",
+      "grades": "6–8",
+      "dayName": "Friday",
+      "fee": 300,
+      "autoCreateStorage": true,
+      "payment": "Please e-transfer $300 to Alliancevb.clinic@gmail.com. Include the athlete’s full name, program name, school location and time slot in the transfer message. Your spot is not secured until payment has been completed."
+  },
   "st-timothy-free-trial": {
       "name": "St. Timothy House League — Free Trial (Grades 6–8)",
       "category": "House League",
@@ -40,7 +53,7 @@ window.ALLIANCE_PROGRAMS = {
       "date": "December 21–23 & 30–31, 2026 · Choose 1–5 days",
       "time": "9:00 AM–4:00 PM",
       "venue": "St. Mary Immaculate Catholic School",
-      "address": "161 Regent St, Richmond Hill, ON",
+      "address": "161 Regent St, Richmond Hill, ON L4C 9N9",
       "dayName": "Selected camp dates",
       "grades": "4–6",
       "fee": 90,
@@ -61,7 +74,7 @@ window.ALLIANCE_PROGRAMS = {
       "date": "December 21–23 & 30–31, 2026 · Choose 1–5 days",
       "time": "9:00 AM–4:00 PM",
       "venue": "St. Mary Immaculate Catholic School",
-      "address": "161 Regent St, Richmond Hill, ON",
+      "address": "161 Regent St, Richmond Hill, ON L4C 9N9",
       "dayName": "Selected camp dates",
       "grades": "7–8",
       "fee": 90,
@@ -314,4 +327,4 @@ window.ALLIANCE_PROGRAMS = {
 };
 
 // Public registration availability; historical program definitions retained.
-window.ALLIANCE_ARCHIVED_PROGRAMS = ["skill-sessions", "house-league-grade-6-9", "clinic-grade-5-8-moraine", "clinic-grade-4-5-fall", "clinic-pleasantville-6-8", "clinic-8-11", "bayview-free-trial", "house-league-bayview-fridays", "12u", "13u", "14u", "15u"];
+window.ALLIANCE_ARCHIVED_PROGRAMS = ["skill-sessions", "winter-rep-small-group-hollywood", "house-league-grade-6-9", "clinic-grade-5-8-moraine", "clinic-grade-4-5-fall", "clinic-pleasantville-6-8", "clinic-8-11", "bayview-free-trial", "house-league-bayview-fridays", "12u", "13u", "14u", "15u"];
